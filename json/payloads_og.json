@@ -252,6 +252,17 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/nanoDNS/nanoDNS_v0.4.elf"
   },
   {
+    "name": "web-file-mgr_v1.15.elf",
+    "size": 1019312,
+    "filename": "web-file-mgr_v1.15.elf",
+    "description": "",
+    "version": "v1.15",
+    "category": "Payloads",
+    "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/web-file-mgr_v1.15.elf"
+  },
+  {
     "name": "web-file-mgr-v1.14.elf",
     "size": 854728,
     "filename": "web-file-mgr-v1.14.elf",
