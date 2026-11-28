@@ -1,14 +1,123 @@
 [
   {
-    "name": "nanoDNS_v0.4.elf",
-    "size": 132352,
-    "filename": "nanoDNS_v0.4.elf",
+    "name": "Kstuff-lite_1.11Beta.elf",
+    "size": 1737080,
+    "filename": "Kstuff-lite_1.11Beta.elf",
     "description": "",
-    "version": "v0.4",
+    "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/nanoDNS/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/nanoDNS/nanoDNS_v0.4.elf"
+    "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/kstuff/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
+  },
+  {
+    "name": "ftpsrv_dr_v1.16.elf",
+    "size": 230640,
+    "filename": "ftpsrv_dr_v1.16.elf",
+    "description": "",
+    "version": "v1.16",
+    "category": "Payloads",
+    "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/ftpsrv/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/ftpsrv/ftpsrv_dr_v1.16.elf"
+  },
+  {
+    "name": "garlic-savemgr_v1.13.1.elf",
+    "size": 1665456,
+    "filename": "garlic-savemgr_v1.13.1.elf",
+    "description": "",
+    "version": "v1.13.1",
+    "category": "Payloads",
+    "checksum": "b0fc2fcdda977d2a1207d77148746859b7ea7f3cfcad02828a7a9b49651807f5",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/garlic-savemgr/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/garlic-savemgr/garlic-savemgr_v1.13.1.elf"
+  },
+  {
+    "name": "OnionHEN_v0.9.0.elf",
+    "size": 4676224,
+    "filename": "OnionHEN_v0.9.0.elf",
+    "description": "",
+    "version": "v0.9.0",
+    "category": "Payloads",
+    "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/onionHEN/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/onionHEN/OnionHEN_v0.9.0.elf"
+  },
+  {
+    "name": "webkit-autoloader-installer_v0.6.1.elf",
+    "size": 3556608,
+    "filename": "webkit-autoloader-installer_v0.6.1.elf",
+    "description": "",
+    "version": "v0.6.1",
+    "category": "Payloads",
+    "checksum": "f662c75a502e4f1bc41b055dcb490625f8222c499ce437dc80f439a3a279e93f",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
+  },
+  {
+    "name": "np-fake-signin_v1.3.elf",
+    "size": 101120,
+    "filename": "np-fake-signin_v1.3.elf",
+    "description": "",
+    "version": "v1.3",
+    "category": "Payloads",
+    "checksum": "2ace1bb0be6d57f91cb24e4d3a221dec2d6d6114ace0a6b5748c6c0dcdb3b9c6",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/np-fake-signin/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/np-fake-signin/np-fake-signin_v1.3.elf"
+  },
+  {
+    "name": "a53_ppr_install_1140_20.09.elf",
+    "size": 287280,
+    "filename": "a53_ppr_install_1140_20.09.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "5d664382ea83e11f0326d9f0544af215a9f329e27fbd1edc483446e0d7b8ee13",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1140_20.09.elf"
+  },
+  {
+    "name": "a53_ppr_install_1160_20.09.elf",
+    "size": 235014,
+    "filename": "a53_ppr_install_1160_20.09.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "e1fb8fb3f373b670564052aefcda6752e51b556cd923fd1764c6e4ac7bd1dd7d",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1160_20.09.elf"
+  },
+  {
+    "name": "kraken-mount_0.0.1-beta.elf",
+    "size": 4327528,
+    "filename": "kraken-mount_0.0.1-beta.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "32cdf8e9aee9a8e91a7acd8884ac4701a75a38d96d483ea00bb7cbf4fe11a522",
+    "url": "https://dabingog.github.io/payloads-update/payloads/kraken-mount/kraken-mount_0.0.1-beta.elf"
+  },
+  {
+    "name": "elfldr_v0.26.elf",
+    "size": 394480,
+    "filename": "elfldr_v0.26.elf",
+    "description": "",
+    "version": "v0.26",
+    "category": "Payloads",
+    "checksum": "ed6d587a057c09d6a95b2176e336d9ffc605e547ac56462128b029e47b8ccea1",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/elfldr/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/elfldr/elfldr_v0.26.elf"
+  },
+  {
+    "name": "ps5debug-NG_v1.3.2.elf",
+    "size": 4059688,
+    "filename": "ps5debug-NG_v1.3.2.elf",
+    "description": "",
+    "version": "v1.3.2",
+    "category": "Payloads",
+    "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/ps5debug-NG/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/ps5debug-NG/ps5debug-NG_v1.3.2.elf"
   },
   {
     "name": "BackPork_v0.1.elf",
@@ -44,36 +153,15 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/shadowmountplus/ShadowMountPlus_1.7beta11.elf"
   },
   {
-    "name": "kraken-mount_0.0.1-beta.elf",
-    "size": 4327528,
-    "filename": "kraken-mount_0.0.1-beta.elf",
+    "name": "DBsTools_0.5.2.elf",
+    "size": 4422968,
+    "filename": "DBsTools_0.5.2.elf",
     "description": "",
     "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "32cdf8e9aee9a8e91a7acd8884ac4701a75a38d96d483ea00bb7cbf4fe11a522",
-    "url": "https://dabingog.github.io/payloads-update/payloads/kraken-mount/kraken-mount_0.0.1-beta.elf"
-  },
-  {
-    "name": "a53_ppr_install_1160_20.09.elf",
-    "size": 235014,
-    "filename": "a53_ppr_install_1160_20.09.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "e1fb8fb3f373b670564052aefcda6752e51b556cd923fd1764c6e4ac7bd1dd7d",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1160_20.09.elf"
-  },
-  {
-    "name": "a53_ppr_install_1140_20.09.elf",
-    "size": 287280,
-    "filename": "a53_ppr_install_1140_20.09.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "5d664382ea83e11f0326d9f0544af215a9f329e27fbd1edc483446e0d7b8ee13",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1140_20.09.elf"
+    "checksum": "79870c88d7001704cde4e81d968c4883a99abba3512a5f5bb105b032414b0313",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/DBsTools/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/DBsTools/DBsTools_0.5.2.elf"
   },
   {
     "name": "pkg-manager_v1.5.1_CN.elf",
@@ -87,61 +175,6 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/pkg-manager/pkg-manager_v1.5.1_CN.elf"
   },
   {
-    "name": "np-fake-signin_v1.3.elf",
-    "size": 101120,
-    "filename": "np-fake-signin_v1.3.elf",
-    "description": "",
-    "version": "v1.3",
-    "category": "Payloads",
-    "checksum": "2ace1bb0be6d57f91cb24e4d3a221dec2d6d6114ace0a6b5748c6c0dcdb3b9c6",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/np-fake-signin/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/np-fake-signin/np-fake-signin_v1.3.elf"
-  },
-  {
-    "name": "Kstuff-lite_1.11Beta.elf",
-    "size": 1737080,
-    "filename": "Kstuff-lite_1.11Beta.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/kstuff/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
-  },
-  {
-    "name": "OnionHEN_v0.9.0.elf",
-    "size": 4676224,
-    "filename": "OnionHEN_v0.9.0.elf",
-    "description": "",
-    "version": "v0.9.0",
-    "category": "Payloads",
-    "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/onionHEN/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/onionHEN/OnionHEN_v0.9.0.elf"
-  },
-  {
-    "name": "elfldr_v0.26.elf",
-    "size": 394480,
-    "filename": "elfldr_v0.26.elf",
-    "description": "",
-    "version": "v0.26",
-    "category": "Payloads",
-    "checksum": "ed6d587a057c09d6a95b2176e336d9ffc605e547ac56462128b029e47b8ccea1",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/elfldr/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/elfldr/elfldr_v0.26.elf"
-  },
-  {
-    "name": "garlic-savemgr_v1.13.1.elf",
-    "size": 1665456,
-    "filename": "garlic-savemgr_v1.13.1.elf",
-    "description": "",
-    "version": "v1.13.1",
-    "category": "Payloads",
-    "checksum": "b0fc2fcdda977d2a1207d77148746859b7ea7f3cfcad02828a7a9b49651807f5",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/garlic-savemgr/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/garlic-savemgr/garlic-savemgr_v1.13.1.elf"
-  },
-  {
     "name": "websrv_v0.34.elf",
     "size": 1597864,
     "filename": "websrv_v0.34.elf",
@@ -151,28 +184,6 @@
     "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263",
     "icon": "https://dabingog.github.io/payloads-update/payloads/websrv/icon0.png",
     "url": "https://dabingog.github.io/payloads-update/payloads/websrv/websrv_v0.34.elf"
-  },
-  {
-    "name": "kylin-core-v2.0.0.elf",
-    "size": 4999968,
-    "filename": "kylin-core-v2.0.0.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/kylin/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/kylin/kylin-core-v2.0.0.elf"
-  },
-  {
-    "name": "syslang-zh-Hant-v0.3.elf",
-    "size": 191840,
-    "filename": "syslang-zh-Hant-v0.3.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/syslang/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/syslang/syslang-zh-Hant-v0.3.elf"
   },
   {
     "name": "syslang-zh-Hans-v0.3.elf",
@@ -186,48 +197,15 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/syslang/syslang-zh-Hans-v0.3.elf"
   },
   {
-    "name": "ftpsrv_dr_v1.16.elf",
-    "size": 230640,
-    "filename": "ftpsrv_dr_v1.16.elf",
-    "description": "",
-    "version": "v1.16",
-    "category": "Payloads",
-    "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/ftpsrv/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/ftpsrv/ftpsrv_dr_v1.16.elf"
-  },
-  {
-    "name": "web-file-mgr-v1.14.elf",
-    "size": 854728,
-    "filename": "web-file-mgr-v1.14.elf",
+    "name": "syslang-zh-Hant-v0.3.elf",
+    "size": 191840,
+    "filename": "syslang-zh-Hant-v0.3.elf",
     "description": "",
     "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "8493c0bd11d77f9cce4b6c93564ffcae7185a5b530ecf856a768519c2514e231",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/web-file-mgr-v1.14.elf"
-  },
-  {
-    "name": "DBsTools_0.5.2.elf",
-    "size": 4422968,
-    "filename": "DBsTools_0.5.2.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "79870c88d7001704cde4e81d968c4883a99abba3512a5f5bb105b032414b0313",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/DBsTools/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/DBsTools/DBsTools_0.5.2.elf"
-  },
-  {
-    "name": "webkit-autoloader-installer_v0.6.1.elf",
-    "size": 3556608,
-    "filename": "webkit-autoloader-installer_v0.6.1.elf",
-    "description": "",
-    "version": "v0.6.1",
-    "category": "Payloads",
-    "checksum": "f662c75a502e4f1bc41b055dcb490625f8222c499ce437dc80f439a3a279e93f",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
+    "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/syslang/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/syslang/syslang-zh-Hant-v0.3.elf"
   },
   {
     "name": "kstuff-fpkg_1.13-dr-t8-r.elf",
@@ -241,14 +219,47 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/kstuff-dr/kstuff-fpkg_1.13-dr-t8-r.elf"
   },
   {
-    "name": "ps5debug-NG_v1.3.2.elf",
-    "size": 4059688,
-    "filename": "ps5debug-NG_v1.3.2.elf",
+    "name": "kstuff-fpkg_1.15dr-t4.elf",
+    "size": 1927240,
+    "filename": "kstuff-fpkg_1.15dr-t4.elf",
     "description": "",
-    "version": "v1.3.2",
+    "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/ps5debug-NG/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/ps5debug-NG/ps5debug-NG_v1.3.2.elf"
+    "checksum": "2acac07e93192856f15cf9dcac645c821ea20c9d2a75438ebcfd988f739828be",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/kstuff-dr/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/kstuff-dr/kstuff-fpkg_1.15dr-t4.elf"
+  },
+  {
+    "name": "kylin-core-v2.0.0.elf",
+    "size": 4999968,
+    "filename": "kylin-core-v2.0.0.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/kylin/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/kylin/kylin-core-v2.0.0.elf"
+  },
+  {
+    "name": "nanoDNS_v0.4.elf",
+    "size": 132352,
+    "filename": "nanoDNS_v0.4.elf",
+    "description": "",
+    "version": "v0.4",
+    "category": "Payloads",
+    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/nanoDNS/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/nanoDNS/nanoDNS_v0.4.elf"
+  },
+  {
+    "name": "web-file-mgr-v1.14.elf",
+    "size": 854728,
+    "filename": "web-file-mgr-v1.14.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "8493c0bd11d77f9cce4b6c93564ffcae7185a5b530ecf856a768519c2514e231",
+    "icon": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/icon0.png",
+    "url": "https://dabingog.github.io/payloads-update/payloads/web-file-mgr/web-file-mgr-v1.14.elf"
   }
 ]
