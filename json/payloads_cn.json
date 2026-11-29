@@ -208,6 +208,17 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hant-v0.3.elf"
   },
   {
+    "name": "kstuff-fpkg_1.15dr-t5-dh.elf",
+    "size": 1927240,
+    "filename": "kstuff-fpkg_1.15dr-t5-dh.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "c8778475eb9afc6a501f587a4a5af2734bcf731949b9bc62076125a2ae608eb7",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/kstuff-fpkg_1.15dr-t5-dh.elf"
+  },
+  {
     "name": "kstuff-fpkg_1.13-dr-t8-r.elf",
     "size": 1845320,
     "filename": "kstuff-fpkg_1.13-dr-t8-r.elf",
