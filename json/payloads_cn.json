@@ -1,5 +1,16 @@
 [
   {
+    "name": "kstuff-ng_v1.00.elf",
+    "size": 1997032,
+    "filename": "kstuff-ng_v1.00.elf",
+    "description": "",
+    "version": "v1.00",
+    "category": "Payloads",
+    "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-ng_v1.00.elf"
+  },
+  {
     "name": "Kstuff-lite_1.11Beta.elf",
     "size": 1737080,
     "filename": "Kstuff-lite_1.11Beta.elf",
