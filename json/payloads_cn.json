@@ -1,68 +1,14 @@
 [
   {
-    "name": "webkit-autoloader-installer_v0.6.1.elf",
-    "size": 3556608,
-    "filename": "webkit-autoloader-installer_v0.6.1.elf",
+    "name": "kstuff-ng_v1.00.elf",
+    "size": 1997032,
+    "filename": "kstuff-ng_v1.00.elf",
     "description": "",
-    "version": "v0.6.1",
+    "version": "v1.00",
     "category": "Payloads",
-    "checksum": "f662c75a502e4f1bc41b055dcb490625f8222c499ce437dc80f439a3a279e93f",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/webkit-autoloader-installer/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
-  },
-  {
-    "name": "garlic-savemgr_v1.13.1.elf",
-    "size": 1665456,
-    "filename": "garlic-savemgr_v1.13.1.elf",
-    "description": "",
-    "version": "v1.13.1",
-    "category": "Payloads",
-    "checksum": "b0fc2fcdda977d2a1207d77148746859b7ea7f3cfcad02828a7a9b49651807f5",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/garlic-savemgr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/garlic-savemgr/garlic-savemgr_v1.13.1.elf"
-  },
-  {
-    "name": "DBsTools_0.5.2.elf",
-    "size": 4422968,
-    "filename": "DBsTools_0.5.2.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "79870c88d7001704cde4e81d968c4883a99abba3512a5f5bb105b032414b0313",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/DBsTools_0.5.2.elf"
-  },
-  {
-    "name": "OnionHEN_v0.9.0.elf",
-    "size": 4676224,
-    "filename": "OnionHEN_v0.9.0.elf",
-    "description": "",
-    "version": "v0.9.0",
-    "category": "Payloads",
-    "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/onionHEN/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/onionHEN/OnionHEN_v0.9.0.elf"
-  },
-  {
-    "name": "kraken-mount_0.0.1-beta.elf",
-    "size": 4327528,
-    "filename": "kraken-mount_0.0.1-beta.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "32cdf8e9aee9a8e91a7acd8884ac4701a75a38d96d483ea00bb7cbf4fe11a522",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kraken-mount/kraken-mount_0.0.1-beta.elf"
-  },
-  {
-    "name": "Kstuff-lite_1.11Beta.elf",
-    "size": 1737080,
-    "filename": "Kstuff-lite_1.11Beta.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5",
+    "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
     "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-ng_v1.00.elf"
   },
   {
     "name": "kstuff-NG_v1.04.elf",
@@ -76,48 +22,15 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-NG_v1.04.elf"
   },
   {
-    "name": "kstuff-ng_v1.00.elf",
-    "size": 1997032,
-    "filename": "kstuff-ng_v1.00.elf",
+    "name": "Kstuff-lite_1.11Beta.elf",
+    "size": 1737080,
+    "filename": "Kstuff-lite_1.11Beta.elf",
     "description": "",
-    "version": "v1.00",
+    "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+    "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5",
     "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-ng_v1.00.elf"
-  },
-  {
-    "name": "syslang-zh-Hant-v0.3.elf",
-    "size": 191840,
-    "filename": "syslang-zh-Hant-v0.3.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hant-v0.3.elf"
-  },
-  {
-    "name": "syslang-zh-Hans-v0.3.elf",
-    "size": 191840,
-    "filename": "syslang-zh-Hans-v0.3.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hans-v0.3.elf"
-  },
-  {
-    "name": "BackPork_v0.1.elf",
-    "size": 99800,
-    "filename": "BackPork_v0.1.elf",
-    "description": "",
-    "version": "v0.1",
-    "category": "Payloads",
-    "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/backpork/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/backpork/BackPork_v0.1.elf"
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
   },
   {
     "name": "ftpsrv_dr_v1.16.elf",
@@ -131,70 +44,37 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/ftpsrv/ftpsrv_dr_v1.16.elf"
   },
   {
-    "name": "websrv_v0.34.elf",
-    "size": 1597864,
-    "filename": "websrv_v0.34.elf",
+    "name": "garlic-savemgr_v1.13.1.elf",
+    "size": 1665456,
+    "filename": "garlic-savemgr_v1.13.1.elf",
     "description": "",
-    "version": "v0.34",
+    "version": "v1.13.1",
     "category": "Payloads",
-    "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/websrv/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/websrv/websrv_v0.34.elf"
+    "checksum": "b0fc2fcdda977d2a1207d77148746859b7ea7f3cfcad02828a7a9b49651807f5",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/garlic-savemgr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/garlic-savemgr/garlic-savemgr_v1.13.1.elf"
   },
   {
-    "name": "nanoDNS_v0.4.elf",
-    "size": 132352,
-    "filename": "nanoDNS_v0.4.elf",
+    "name": "OnionHEN_v0.9.0.elf",
+    "size": 4676224,
+    "filename": "OnionHEN_v0.9.0.elf",
     "description": "",
-    "version": "v0.4",
+    "version": "v0.9.0",
     "category": "Payloads",
-    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/nanoDNS/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/nanoDNS/nanoDNS_v0.4.elf"
+    "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/onionHEN/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/onionHEN/OnionHEN_v0.9.0.elf"
   },
   {
-    "name": "kylin-core-v2.0.0.elf",
-    "size": 4999968,
-    "filename": "kylin-core-v2.0.0.elf",
+    "name": "webkit-autoloader-installer_v0.6.1.elf",
+    "size": 3556608,
+    "filename": "webkit-autoloader-installer_v0.6.1.elf",
     "description": "",
-    "version": "v1.0.0",
+    "version": "v0.6.1",
     "category": "Payloads",
-    "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kylin/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kylin/kylin-core-v2.0.0.elf"
-  },
-  {
-    "name": "elfldr_v0.26.elf",
-    "size": 394480,
-    "filename": "elfldr_v0.26.elf",
-    "description": "",
-    "version": "v0.26",
-    "category": "Payloads",
-    "checksum": "ed6d587a057c09d6a95b2176e336d9ffc605e547ac56462128b029e47b8ccea1",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/elfldr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/elfldr/elfldr_v0.26.elf"
-  },
-  {
-    "name": "web-file-mgr-v1.14.elf",
-    "size": 854728,
-    "filename": "web-file-mgr-v1.14.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "8493c0bd11d77f9cce4b6c93564ffcae7185a5b530ecf856a768519c2514e231",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/web-file-mgr-v1.14.elf"
-  },
-  {
-    "name": "web-file-mgr_v1.15.elf",
-    "size": 1019312,
-    "filename": "web-file-mgr_v1.15.elf",
-    "description": "",
-    "version": "v1.15",
-    "category": "Payloads",
-    "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/web-file-mgr_v1.15.elf"
+    "checksum": "f662c75a502e4f1bc41b055dcb490625f8222c499ce437dc80f439a3a279e93f",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/webkit-autoloader-installer/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
   },
   {
     "name": "np-fake-signin_v1.3.elf",
@@ -206,39 +86,6 @@
     "checksum": "2ace1bb0be6d57f91cb24e4d3a221dec2d6d6114ace0a6b5748c6c0dcdb3b9c6",
     "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/np-fake-signin/icon0.png",
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/np-fake-signin/np-fake-signin_v1.3.elf"
-  },
-  {
-    "name": "kstuff-fpkg_1.15dr-t5-dh.elf",
-    "size": 1927240,
-    "filename": "kstuff-fpkg_1.15dr-t5-dh.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "c8778475eb9afc6a501f587a4a5af2734bcf731949b9bc62076125a2ae608eb7",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/kstuff-fpkg_1.15dr-t5-dh.elf"
-  },
-  {
-    "name": "kstuff-fpkg_1.13-dr-t8-r.elf",
-    "size": 1845320,
-    "filename": "kstuff-fpkg_1.13-dr-t8-r.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "127332652374157b8ee0f5eb1128976f9055b88df5da89c0c54183e9c326fc7f",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/kstuff-fpkg_1.13-dr-t8-r.elf"
-  },
-  {
-    "name": "pkg-manager_v1.5.1_CN.elf",
-    "size": 2037392,
-    "filename": "pkg-manager_v1.5.1_CN.elf",
-    "description": "",
-    "version": "v1.5.1_CN",
-    "category": "Payloads",
-    "checksum": "302f5c0da0f9445969b834627c36546b0c4be727e489139153eeafc9bba8b290",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/pkg-manager/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/pkg-manager/pkg-manager_v1.5.1_CN.elf"
   },
   {
     "name": "a53_ppr_install_1140_20.09.elf",
@@ -263,15 +110,47 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/a53/a53_ppr_install_1160_20.09.elf"
   },
   {
-    "name": "ShadowMountPlus_1.7beta11.elf",
-    "size": 3614944,
-    "filename": "ShadowMountPlus_1.7beta11.elf",
+    "name": "kraken-mount_0.0.1-beta.elf",
+    "size": 4327528,
+    "filename": "kraken-mount_0.0.1-beta.elf",
     "description": "",
     "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "08c843018750bef013fe3a4de5f80c5c9738c6c2dafa2406e6b6e68d7585f3da",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/ShadowMountPlus_1.7beta11.elf"
+    "checksum": "32cdf8e9aee9a8e91a7acd8884ac4701a75a38d96d483ea00bb7cbf4fe11a522",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kraken-mount/kraken-mount_0.0.1-beta.elf"
+  },
+  {
+    "name": "elfldr_v0.26.elf",
+    "size": 394480,
+    "filename": "elfldr_v0.26.elf",
+    "description": "",
+    "version": "v0.26",
+    "category": "Payloads",
+    "checksum": "ed6d587a057c09d6a95b2176e336d9ffc605e547ac56462128b029e47b8ccea1",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/elfldr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/elfldr/elfldr_v0.26.elf"
+  },
+  {
+    "name": "ps5debug-NG_v1.3.2.elf",
+    "size": 4059688,
+    "filename": "ps5debug-NG_v1.3.2.elf",
+    "description": "",
+    "version": "v1.3.2",
+    "category": "Payloads",
+    "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/ps5debug-NG/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/ps5debug-NG/ps5debug-NG_v1.3.2.elf"
+  },
+  {
+    "name": "BackPork_v0.1.elf",
+    "size": 99800,
+    "filename": "BackPork_v0.1.elf",
+    "description": "",
+    "version": "v0.1",
+    "category": "Payloads",
+    "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/backpork/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/backpork/BackPork_v0.1.elf"
   },
   {
     "name": "ShadowMountPlus_1.6test15f2.elf",
@@ -285,14 +164,146 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/ShadowMountPlus_1.6test15f2.elf"
   },
   {
-    "name": "ps5debug-NG_v1.3.2.elf",
-    "size": 4059688,
-    "filename": "ps5debug-NG_v1.3.2.elf",
+    "name": "ShadowMountPlus_1.7beta12.elf",
+    "size": 3626576,
+    "filename": "ShadowMountPlus_1.7beta12.elf",
     "description": "",
-    "version": "v1.3.2",
+    "version": "v1.0.0",
     "category": "Payloads",
-    "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/ps5debug-NG/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/ps5debug-NG/ps5debug-NG_v1.3.2.elf"
+    "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/ShadowMountPlus_1.7beta12.elf"
+  },
+  {
+    "name": "ShadowMountPlus_1.7beta11.elf",
+    "size": 3614944,
+    "filename": "ShadowMountPlus_1.7beta11.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "08c843018750bef013fe3a4de5f80c5c9738c6c2dafa2406e6b6e68d7585f3da",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/shadowmountplus/ShadowMountPlus_1.7beta11.elf"
+  },
+  {
+    "name": "DBsTools_0.5.2.elf",
+    "size": 4422968,
+    "filename": "DBsTools_0.5.2.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "79870c88d7001704cde4e81d968c4883a99abba3512a5f5bb105b032414b0313",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/DBsTools_0.5.2.elf"
+  },
+  {
+    "name": "pkg-manager_v1.5.1_CN.elf",
+    "size": 2037392,
+    "filename": "pkg-manager_v1.5.1_CN.elf",
+    "description": "",
+    "version": "v1.5.1_CN",
+    "category": "Payloads",
+    "checksum": "302f5c0da0f9445969b834627c36546b0c4be727e489139153eeafc9bba8b290",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/pkg-manager/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/pkg-manager/pkg-manager_v1.5.1_CN.elf"
+  },
+  {
+    "name": "websrv_v0.34.elf",
+    "size": 1597864,
+    "filename": "websrv_v0.34.elf",
+    "description": "",
+    "version": "v0.34",
+    "category": "Payloads",
+    "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/websrv/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/websrv/websrv_v0.34.elf"
+  },
+  {
+    "name": "syslang-zh-Hans-v0.3.elf",
+    "size": 191840,
+    "filename": "syslang-zh-Hans-v0.3.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hans-v0.3.elf"
+  },
+  {
+    "name": "syslang-zh-Hant-v0.3.elf",
+    "size": 191840,
+    "filename": "syslang-zh-Hant-v0.3.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hant-v0.3.elf"
+  },
+  {
+    "name": "kstuff-fpkg_1.15dr-t5-dh.elf",
+    "size": 1927240,
+    "filename": "kstuff-fpkg_1.15dr-t5-dh.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "c8778475eb9afc6a501f587a4a5af2734bcf731949b9bc62076125a2ae608eb7",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/kstuff-fpkg_1.15dr-t5-dh.elf"
+  },
+  {
+    "name": "kstuff-fpkg_1.13-dr-t8-r.elf",
+    "size": 1845320,
+    "filename": "kstuff-fpkg_1.13-dr-t8-r.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "127332652374157b8ee0f5eb1128976f9055b88df5da89c0c54183e9c326fc7f",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff-dr/kstuff-fpkg_1.13-dr-t8-r.elf"
+  },
+  {
+    "name": "kylin-core-v2.0.0.elf",
+    "size": 4999968,
+    "filename": "kylin-core-v2.0.0.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kylin/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kylin/kylin-core-v2.0.0.elf"
+  },
+  {
+    "name": "nanoDNS_v0.4.elf",
+    "size": 132352,
+    "filename": "nanoDNS_v0.4.elf",
+    "description": "",
+    "version": "v0.4",
+    "category": "Payloads",
+    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/nanoDNS/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/nanoDNS/nanoDNS_v0.4.elf"
+  },
+  {
+    "name": "web-file-mgr_v1.15.elf",
+    "size": 1019312,
+    "filename": "web-file-mgr_v1.15.elf",
+    "description": "",
+    "version": "v1.15",
+    "category": "Payloads",
+    "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/web-file-mgr_v1.15.elf"
+  },
+  {
+    "name": "web-file-mgr-v1.14.elf",
+    "size": 854728,
+    "filename": "web-file-mgr-v1.14.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "8493c0bd11d77f9cce4b6c93564ffcae7185a5b530ecf856a768519c2514e231",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/web-file-mgr-v1.14.elf"
   }
 ]
