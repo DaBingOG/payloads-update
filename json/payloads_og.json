@@ -164,17 +164,6 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/shadowmountplus/ShadowMountPlus_1.7beta12.elf"
   },
   {
-    "name": "DBsTools_0.5.2.elf",
-    "size": 4422968,
-    "filename": "DBsTools_0.5.2.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "79870c88d7001704cde4e81d968c4883a99abba3512a5f5bb105b032414b0313",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/DBsTools/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/DBsTools/DBsTools_0.5.2.elf"
-  },
-  {
     "name": "DBsTools_0.5.3.elf",
     "size": 4422968,
     "filename": "DBsTools_0.5.3.elf",
