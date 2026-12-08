@@ -175,6 +175,17 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/DBsTools_0.5.2.elf"
   },
   {
+    "name": "DBsTools_0.5.3.elf",
+    "size": 4422968,
+    "filename": "DBsTools_0.5.3.elf",
+    "description": "",
+    "version": "v1.0.0",
+    "category": "Payloads",
+    "checksum": "87f64f87a9e8bb0b550d9f5c4b9a6bf797d8ad0a085446ca6244250d3487bef2",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/DBsTools/DBsTools_0.5.3.elf"
+  },
+  {
     "name": "pkg-manager_v1.5.1_CN.elf",
     "size": 2037392,
     "filename": "pkg-manager_v1.5.1_CN.elf",
