@@ -11,28 +11,6 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/elfldr/elfldr_v0.26.elf"
   },
   {
-    "name": "a53_ppr_install_1140_20.09.elf",
-    "size": 287280,
-    "filename": "a53_ppr_install_1140_20.09.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "5d664382ea83e11f0326d9f0544af215a9f329e27fbd1edc483446e0d7b8ee13",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1140_20.09.elf"
-  },
-  {
-    "name": "a53_ppr_install_1160_20.09.elf",
-    "size": 235014,
-    "filename": "a53_ppr_install_1160_20.09.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "e1fb8fb3f373b670564052aefcda6752e51b556cd923fd1764c6e4ac7bd1dd7d",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/a53/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/a53/a53_ppr_install_1160_20.09.elf"
-  },
-  {
     "name": "syslang-zh-Hant-v0.3.elf",
     "size": 191840,
     "filename": "syslang-zh-Hant-v0.3.elf",
