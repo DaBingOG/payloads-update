@@ -230,6 +230,17 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
   },
   {
+    "name": "web-file-mgr_v1.18.elf",
+    "size": 1084968,
+    "filename": "web-file-mgr_v1.18.elf",
+    "description": "",
+    "version": "v1.18",
+    "category": "Payloads",
+    "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/web-file-mgr/web-file-mgr_v1.18.elf"
+  },
+  {
     "name": "web-file-mgr-v1.14.elf",
     "size": 854728,
     "filename": "web-file-mgr-v1.14.elf",
