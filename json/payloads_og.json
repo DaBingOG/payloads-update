@@ -230,15 +230,15 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/DBsTools/DBsTools_0.5.6.elf"
   },
   {
-    "name": "webkit-autoloader-installer_v0.6.1.elf",
-    "size": 3556608,
-    "filename": "webkit-autoloader-installer_v0.6.1.elf",
+    "name": "webkit-autoloader-installer_v0.9.1-CN.elf",
+    "size": 1803520,
+    "filename": "webkit-autoloader-installer_v0.9.1-CN.elf",
     "description": "",
-    "version": "v0.6.1",
+    "version": "v0.9.1-CN",
     "category": "Payloads",
-    "checksum": "f662c75a502e4f1bc41b055dcb490625f8222c499ce437dc80f439a3a279e93f",
+    "checksum": "ef8758d74dde331213978080b6b172b92f67afeb5dc75077c536b84b9935eb21",
     "icon": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.6.1.elf"
+    "url": "https://dabingog.github.io/payloads-update/payloads/webkit-autoloader-installer/webkit-autoloader-installer_v0.9.1-CN.elf"
   },
   {
     "name": "web-file-mgr_v1.18.elf",
