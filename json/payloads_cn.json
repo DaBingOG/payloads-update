@@ -131,6 +131,28 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
   },
   {
+    "name": "kstuff-ng-14xx_v1.06.elf",
+    "size": 2173752,
+    "filename": "kstuff-ng-14xx_v1.06.elf",
+    "description": "",
+    "version": "v1.06",
+    "category": "Payloads",
+    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-ng-14xx_v1.06.elf"
+  },
+  {
+    "name": "kstuff-ng_v1.06.elf",
+    "size": 2094664,
+    "filename": "kstuff-ng_v1.06.elf",
+    "description": "",
+    "version": "v1.06",
+    "category": "Payloads",
+    "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/icon0.png",
+    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/kstuff/kstuff-ng_v1.06.elf"
+  },
+  {
     "name": "websrv_v0.34.elf",
     "size": 1597864,
     "filename": "websrv_v0.34.elf",
