@@ -109,28 +109,6 @@
     "url": "https://dabingog.github.io/payloads-update/payloads/kylin/kylin-core-v2.0.0.elf"
   },
   {
-    "name": "kstuff-NG_v1.04.elf",
-    "size": 1987896,
-    "filename": "kstuff-NG_v1.04.elf",
-    "description": "",
-    "version": "v1.04",
-    "category": "Payloads",
-    "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/kstuff/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/kstuff/kstuff-NG_v1.04.elf"
-  },
-  {
-    "name": "Kstuff-lite_1.11Beta.elf",
-    "size": 1737080,
-    "filename": "Kstuff-lite_1.11Beta.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "62d9bb6f16531e1c10fd522cb918431eaa3319dcd37405af5cc0b2240d7b2ee5",
-    "icon": "https://dabingog.github.io/payloads-update/payloads/kstuff/icon0.png",
-    "url": "https://dabingog.github.io/payloads-update/payloads/kstuff/Kstuff-lite_1.11Beta.elf"
-  },
-  {
     "name": "kstuff-ng-14xx_v1.06.elf",
     "size": 2173752,
     "filename": "kstuff-ng-14xx_v1.06.elf",
