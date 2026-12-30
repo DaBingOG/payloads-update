@@ -11,17 +11,6 @@
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/elfldr/elfldr_v0.26.elf"
   },
   {
-    "name": "syslang-zh-Hant-v0.3.elf",
-    "size": 191840,
-    "filename": "syslang-zh-Hant-v0.3.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "b535d928b3dff1fe113090d5272680478a40722a137cacd682e83efcaba639fe",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hant-v0.3.elf"
-  },
-  {
     "name": "syslang-zh-Hans-v0.3b.elf",
     "size": 192104,
     "filename": "syslang-zh-Hans-v0.3b.elf",
@@ -31,17 +20,6 @@
     "checksum": "03e5fd471735fd05d6774b64c0e3e133894787b4ce87df56d5be5e51141720de",
     "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
     "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hans-v0.3b.elf"
-  },
-  {
-    "name": "syslang-zh-Hans-v0.3.elf",
-    "size": 191840,
-    "filename": "syslang-zh-Hans-v0.3.elf",
-    "description": "",
-    "version": "v1.0.0",
-    "category": "Payloads",
-    "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
-    "icon": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/icon0.png",
-    "url": "https://cdn.jsdmirror.com/gh/dabingog/payloads-update@main/payloads/syslang/syslang-zh-Hans-v0.3.elf"
   },
   {
     "name": "syslang-zh-Hant-v0.3b.elf",
